@@ -1,0 +1,38 @@
+.password-wrapper {
+  position: relative;
+  width: 300px; /* Adjust as needed */
+  margin-bottom: 20px;
+}
+
+.password-wrapper input {
+  width: 100%;
+  padding: 10px 40px 10px 10px; /* space for icon on right */
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.password-wrapper .toggle-password {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.password-wrapper .toggle-password:focus {
+  outline: none;
+}
+
+.eye-icon {
+  width: 24px;
+  height: 24px;
+  stroke: #666;
+  user-select: none;
+  pointer-events: none; /* So the button receives the click, not the SVG */
+}

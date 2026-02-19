@@ -1,0 +1,22 @@
+<!--h2>Register Details</h2-->
+<!--form method="post">{% csrf_token %}{{ form.as_p }}<button>Submit</button></form-->
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Register</title>
+    <link rel="stylesheet" href="{% static 'css/registration.css' %}">
+</head>
+<body>
+
+    <form method="post">
+        <h2>Registration Details</h2>
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Submit</button>
+    </form>
+
+</body>
+</html>

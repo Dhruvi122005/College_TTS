@@ -1,0 +1,34 @@
+<!-- <h2>Timetable Form</h2>
+<form method="POST">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Save</button>
+</form>
+<a href="{% url 'timetable_list' %}">Back</a> -->
+
+
+
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Timetable Form</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'css/form.css' %}">
+</head>
+<body>
+    <div class="container">
+        <div class="form-box">
+            <h2>📝 Timetable Form</h2>
+            <form method="POST">
+                {% csrf_token %}
+                {{ form.as_p }}
+                <div class="button-group">
+                    <button type="submit" class="btn btn-save">💾 Save</button>
+                    <a href="{% url 'timetable_list' %}" class="btn btn-back">← Back</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
